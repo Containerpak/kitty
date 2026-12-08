@@ -4,7 +4,7 @@
   "name": "Kitty",
   "description": "A GPU-accelerated terminal emulator with tabs and layouts.",
   "version": "0.45.0",
-  "image": "ghcr.io/containerpak/kitty@sha256:44664ca0029b53cc82932c5ae0adb9b22a642ebba9755f8416623ba0514486cc",
+  "image": "ghcr.io/containerpak/kitty@sha256:3b40b28ae2e9f7e3e8d617828fa34154c5c45f8370899c958defda67443baaa5",
   "binaries": [
     "/usr/bin/kitty",
     "/usr/bin/kitten"
